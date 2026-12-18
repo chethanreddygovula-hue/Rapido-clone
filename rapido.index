@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./rapido.css">
+</head>
+
+<body>
+    <nav>
+        <div>
+            <button class="nav-btn">Rapido</button>
+        </div>
+        <div>
+            <ol class="nav-list">
+                <li>Home</li>
+                <li>About</li>
+                <li>safety</li>
+                <li>Careers</li>
+                <li>Blog</li>
+                <li>Contact</li>
+                <button class="list-btn">Download app</button>
+            </ol>
+        </div>
+    </nav>
+    <hr>
+</body>
+
+</html>
